@@ -1,0 +1,11 @@
+<p style="color: green"><%= notice %></p>
+<%= render @place %>
+
+<strong>Champs in the location </strong>
+<ul class="list-group">
+  <%Character.find_each do |char|%>
+    <% if char.location == @place.location %>
+      <li class="list-group-item"><%= link_to char.name, character_path(char) %></li>
+    <% end %>
+  <% end %>
+</ul>

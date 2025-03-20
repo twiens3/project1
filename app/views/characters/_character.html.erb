@@ -1,0 +1,58 @@
+<div id="<%= dom_id character %>">
+  <p>
+    <strong>Champ:</strong>
+    <%= character.champ_id %>
+  </p>
+
+  <p>
+    <strong>Name:</strong>
+    <%= character.name %>
+  </p>
+
+  <p>
+    <strong>Classtype:</strong>
+    <%= character.classtype %>
+  </p>
+
+  <p>
+    <strong>Style:</strong>
+    <%= character.style %>
+  </p>
+
+  <p>
+    <strong>Difficulty:</strong>
+    <%= character.difficulty %>
+  </p>
+
+  <p>
+    <strong>Damagetype:</strong>
+    <%= character.damagetype %>
+  </p>
+
+  <p>
+    <strong>Damage:</strong>
+    <%= character.damage %>
+  </p>
+
+  <p>
+    <strong>Sturdiness:</strong>
+    <%= character.sturdiness %>
+  </p>
+
+  <p>
+    <strong>Crowd-control:</strong>
+    <%= character.crowd_control %>
+  </p>
+
+  <p>
+    <strong>Mobility:</strong>
+    <%= character.mobility %>
+  </p>
+  <p>
+    <strong>Functionality:</strong>
+    <%= character.functionality%>
+  </p>
+  <p>
+    <strong>location:</strong>
+    <%= link_to character.location, place_path(character.location)%>
+</div>

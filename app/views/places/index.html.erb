@@ -1,0 +1,21 @@
+<p style="color: green"><%= notice %></p>
+
+<% content_for :title, "Places" %>
+
+<h1>Places</h1>
+
+<table class="table table-striped">
+  <tr>
+    <td>location</td>
+    <td>champions</td>
+    <td>more info</td>
+  </tr>
+    <% @places.each do |place| %>
+  <tr>
+    <td><%= place.location %></td>
+    <td><%= place.numberofchamps %></td>
+    <td><%= link_to "Show this place", place_path(place.location) %></td>
+  </tr>
+  <% end %>
+</table>
+

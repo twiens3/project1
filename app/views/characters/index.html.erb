@@ -1,0 +1,21 @@
+<p style="color: green"><%= notice %></p>
+<% content_for :title, "Characters" %>
+<h1>Characters</h1>
+
+
+
+<table class="table table-striped">
+  <tr>
+    <td>champion</td>
+    <td>class</td>
+    <td>more info</td>
+  </tr>
+  <% @characters.each do |character| %>
+  <tr>
+    <td><%= character.name%></td>
+    <td><%= character.classtype%></td>
+    <td><%= link_to "Show this character", character %></td>
+  </tr>
+  <% end %>
+</table>
+<%= paginate @characters%>
