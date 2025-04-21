@@ -63,4 +63,4 @@ gem 'faker'
 
 gem 'kaminari'
 
-gem 'bootstrap', '~> 5.1.0'
+gem 'bootstrap', '~> 5.3.5'
